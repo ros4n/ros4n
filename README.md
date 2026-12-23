@@ -7,7 +7,7 @@
 
 I'm a final-year Computer Engineering student at Thapathali Campus. I like software where something happens live: teams reshuffling, bids landing, files changing.
 
-**I'm looking for a software engineering internship or junior role.** [Portfolio](https://roshanpoudel.info.np) · [LinkedIn](https://www.linkedin.com/in/roshan-poudel-268266343/) · [Email](mailto:roshanp2196@gmail.com)
+[Portfolio](https://roshanpoudel.info.np) · [LinkedIn](https://www.linkedin.com/in/roshan-poudel-268266343/) · [Email](mailto:roshanp2196@gmail.com)
 
 ## Things I've built
 
