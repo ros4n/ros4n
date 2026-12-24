@@ -1,9 +1,8 @@
 <a href="https://roshanpoudel.info.np">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Roshan Poudel. I build full-stack web apps, end to end.">
-  </picture>
+  <img src="assets/hero-christmas.svg" width="100%" alt="Roshan Poudel. I build full-stack web apps, end to end. A Christmas tree and string lights decorate three stacked layers: interface, API and data.">
 </a>
+
+Merry Christmas, and thanks for stopping by.
 
 I'm a final-year Computer Engineering student at Thapathali Campus. I like software where something happens live: teams reshuffling, bids landing, files changing.
 
