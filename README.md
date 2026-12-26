@@ -30,11 +30,11 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://documentai-frontend-orpin.vercel.app"><img src="assets/snappy.png" alt="Snappy, a phone app for filling in paper forms"></a>
-      <h3>Snappy</h3>
-      <p>Scan a paper form, pull out the text, and fill it in from your saved details.</p>
-      <p><sub>React, TypeScript, Django, OCR</sub></p>
-      <p><a href="https://documentai-frontend-orpin.vercel.app">Live app</a> · <a href="https://github.com/ros4n/DocumentAI">Code</a></p>
+      <a href="https://github.com/ros4n/mailroom"><img src="assets/mailroom-inbox.png" alt="The Mailroom inbox with sample mail from three accounts"></a>
+      <h3>Mailroom</h3>
+      <p>All your Gmail accounts in one inbox, running on your own computer. Replies go out from the address the mail came to, and tracking pixels are removed.</p>
+      <p><sub>React, Node.js, Express, SQLite</sub></p>
+      <p><a href="https://github.com/ros4n/mailroom">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ros4n/FolderPal"><img src="assets/folderpal.png" alt="FolderPal: know what changed in your folders"></a>
@@ -44,19 +44,8 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p><a href="https://github.com/ros4n/FolderPal">Code</a></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ros4n/mailroom"><img src="assets/mailroom.png" alt="Mailroom, showing sample mail from three accounts in one inbox"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Mailroom</h3>
-      <p>All your Gmail accounts in one inbox, running on your own computer. Replies go out from the address the mail came to, and tracking pixels are removed.</p>
-      <p><sub>React, Node.js, Express, SQLite</sub></p>
-      <p><a href="https://github.com/ros4n/mailroom">Code</a></p>
-    </td>
-  </tr>
 </table>
 
-**Also:** [ManageAI](https://github.com/ros4n/ManageAI), a chat app that remembers past conversations and turns them into flashcards · [AnalyzeAI](https://github.com/prashant7738/multiagent-analyst), a collaborative multi-agent data analyst · [Airline delay pipeline](https://github.com/ros4n/Data-Pipeline), from raw data to charts
+**Also:** [Snappy](https://github.com/ros4n/DocumentAI), which scans paper forms and fills them in from saved details · [ManageAI](https://github.com/ros4n/ManageAI), a chat app that remembers past conversations and turns them into flashcards · [AnalyzeAI](https://github.com/prashant7738/multiagent-analyst), a collaborative multi-agent data analyst · [Airline delay pipeline](https://github.com/ros4n/Data-Pipeline), from raw data to charts
 
 <sub>I also commit from <a href="https://github.com/roshan080bct036-coder">roshan080bct036-coder</a>.</sub>
