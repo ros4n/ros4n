@@ -21,14 +21,21 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p><a href="https://sides-rho.vercel.app">Live app</a> · <a href="https://github.com/ros4n/Sides">Code</a></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://habit-watch-demo.vercel.app"><img src="assets/habit-watch.png" alt="Habit Watch: a drawn hand pulls at hair, and a banner says hair pulling, hand down"></a>
+      <h3>Habit Watch</h3>
+      <p>Notices nail biting and hair pulling through your webcam and tells you to put your hand down. I trained the hair pulling model on public recordings, and the video stays on your device.</p>
+      <p><sub>Python, PyTorch, MediaPipe, JavaScript</sub></p>
+      <p><a href="https://habit-watch-demo.vercel.app">Live demo</a> · <a href="https://github.com/ros4n/habit-watch">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://live-bid-flax.vercel.app"><img src="assets/livebid.png" alt="LiveBid landing page, shown with an example pocket watch lot"></a>
       <h3>LiveBid</h3>
       <p>Real-time auctions, with a WebSocket room for each lot and every bid validated on the server.</p>
       <p><sub>React, Django Channels, PostgreSQL</sub></p>
       <p><a href="https://live-bid-flax.vercel.app">Live app</a> · <a href="https://github.com/ros4n/LiveBid">Code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ros4n/mailroom"><img src="assets/mailroom-inbox.png" alt="The Mailroom inbox with sample mail from three accounts"></a>
       <h3>Mailroom</h3>
@@ -36,6 +43,8 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p><sub>React, Node.js, Express, SQLite</sub></p>
       <p><a href="https://github.com/ros4n/mailroom">Code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ros4n/FolderPal"><img src="assets/folderpal.png" alt="FolderPal: know what changed in your folders"></a>
       <h3>FolderPal</h3>
@@ -43,9 +52,16 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p><sub>Rust, Tauri, Svelte, SQLite</sub></p>
       <p><a href="https://github.com/ros4n/FolderPal">Code</a></p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://documentai-frontend-orpin.vercel.app"><img src="assets/snappy.png" alt="Snappy, a phone app for filling in paper forms"></a>
+      <h3>Snappy</h3>
+      <p>Scan a paper form, pull out the text, and fill it in from your saved details.</p>
+      <p><sub>React, TypeScript, Django, OCR</sub></p>
+      <p><a href="https://documentai-frontend-orpin.vercel.app">Live app</a> · <a href="https://github.com/ros4n/DocumentAI">Code</a></p>
+    </td>
   </tr>
 </table>
 
-**Also:** [Snappy](https://github.com/ros4n/DocumentAI), which scans paper forms and fills them in from saved details · [ManageAI](https://github.com/ros4n/ManageAI), a chat app that remembers past conversations and turns them into flashcards · [AnalyzeAI](https://github.com/prashant7738/multiagent-analyst), a collaborative multi-agent data analyst · [Airline delay pipeline](https://github.com/ros4n/Data-Pipeline), from raw data to charts
+**Also:** [ManageAI](https://github.com/ros4n/ManageAI), a chat app that remembers past conversations and turns them into flashcards · [AnalyzeAI](https://github.com/prashant7738/multiagent-analyst), a collaborative multi-agent data analyst · [Airline delay pipeline](https://github.com/ros4n/Data-Pipeline), from raw data to charts
 
 <sub>I also commit from <a href="https://github.com/roshan080bct036-coder">roshan080bct036-coder</a>.</sub>
