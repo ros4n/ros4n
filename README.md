@@ -1,8 +1,9 @@
 <a href="https://roshanpoudel.info.np">
-  <img src="assets/hero-christmas.svg" width="100%" alt="Roshan Poudel. I build full-stack web apps, end to end. A Christmas tree and string lights decorate three stacked layers: interface, API and data.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Roshan Poudel. I build full-stack web apps, end to end.">
+  </picture>
 </a>
-
-Merry Christmas, and thanks for stopping by.
 
 I'm a final-year Computer Engineering student at Thapathali Campus. I like software where something happens live: teams reshuffling, bids landing, files changing.
 
@@ -41,6 +42,17 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p>A Windows app that records file changes while you work and flags files that break your folder's rules.</p>
       <p><sub>Rust, Tauri, Svelte, SQLite</sub></p>
       <p><a href="https://github.com/ros4n/FolderPal">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ros4n/mailroom"><img src="assets/mailroom.png" alt="Mailroom, showing sample mail from three accounts in one inbox"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Mailroom</h3>
+      <p>All your Gmail accounts in one inbox, running on your own computer. Replies go out from the address the mail came to, and tracking pixels are removed.</p>
+      <p><sub>React, Node.js, Express, SQLite</sub></p>
+      <p><a href="https://github.com/ros4n/mailroom">Code</a></p>
     </td>
   </tr>
 </table>
