@@ -30,7 +30,7 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://live-bid-flax.vercel.app"><img src="assets/livebid.png" alt="LiveBid landing page, shown with an example pocket watch lot"></a>
+      <a href="https://live-bid-flax.vercel.app"><img src="assets/livebid.png" alt="LiveBid home page, shown with a sample singing bowl lot"></a>
       <h3>LiveBid</h3>
       <p>Real-time auctions, with a WebSocket room for each lot and every bid validated on the server.</p>
       <p><sub>React, Django Channels, PostgreSQL</sub></p>
