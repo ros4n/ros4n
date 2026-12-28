@@ -46,7 +46,7 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ros4n/FolderPal"><img src="assets/folderpal.png" alt="FolderPal: know what changed in your folders"></a>
+      <a href="https://github.com/ros4n/FolderPal"><img src="assets/folderpal-alerts.png" alt="FolderPal alerts listing sample files that break the folder rules"></a>
       <h3>FolderPal</h3>
       <p>A Windows app that records file changes while you work and flags files that break your folder's rules.</p>
       <p><sub>Rust, Tauri, Svelte, SQLite</sub></p>
