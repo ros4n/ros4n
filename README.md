@@ -13,6 +13,15 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://multiagent-analyst.vercel.app"><img src="assets/analyzeai.png" width="100%" alt="AnalyzeAI: a sales report whose total matches a pink copy that was added up again"></a>
+      <h3>AnalyzeAI</h3>
+      <p>Turns a shop's sales file into a clear report you can ask questions about. Six agents share the work, plain code does the sums, and no report is made unless its total matches the file. Built with Prashant Kafle, Santosh Khadka and Sushil Bhatta; my part includes the report, the file chat, sign-in, deployment and the current design.</p>
+      <p><sub>React, FastAPI, LangGraph, OpenAI, PostgreSQL</sub></p>
+      <p><a href="https://multiagent-analyst.vercel.app">Live app</a> · <a href="https://github.com/prashant7738/multiagent-analyst">Code</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://sides-rho.vercel.app"><img src="assets/sides.png" alt="Sides landing page"></a>
       <h3>Sides</h3>
@@ -62,6 +71,6 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
   </tr>
 </table>
 
-**Also:** [ManageAI](https://github.com/ros4n/ManageAI), a chat app that remembers past conversations and turns them into flashcards · [AnalyzeAI](https://github.com/prashant7738/multiagent-analyst), a collaborative multi-agent data analyst · [Airline delay pipeline](https://github.com/ros4n/Data-Pipeline), from raw data to charts
+**Also:** [ManageAI](https://github.com/ros4n/ManageAI), a chat app that remembers past conversations and turns them into flashcards · [Airline delay pipeline](https://github.com/ros4n/Data-Pipeline), from raw data to charts
 
 <sub>I also commit from <a href="https://github.com/roshan080bct036-coder">roshan080bct036-coder</a>.</sub>
