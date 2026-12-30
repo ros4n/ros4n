@@ -13,15 +13,13 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://multiagent-analyst.vercel.app"><img src="assets/analyzeai.png" width="100%" alt="AnalyzeAI: a sales report whose total matches a pink copy that was added up again"></a>
+    <td width="50%" valign="top">
+      <a href="https://multiagent-analyst.vercel.app"><img src="assets/analyzeai-home.png" alt="AnalyzeAI: a sales report whose total matches a pink copy that was added up again"></a>
       <h3>AnalyzeAI</h3>
       <p>Turns a shop's sales file into a clear report you can ask questions about. Six agents share the work, plain code does the sums, and no report is made unless its total matches the file. Built with Prashant Kafle, Santosh Khadka and Sushil Bhatta; my part includes the report, the file chat, sign-in, deployment and the current design.</p>
       <p><sub>React, FastAPI, LangGraph, OpenAI, PostgreSQL</sub></p>
       <p><a href="https://multiagent-analyst.vercel.app">Live app</a> · <a href="https://github.com/prashant7738/multiagent-analyst">Code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://sides-rho.vercel.app"><img src="assets/sides.png" alt="Sides landing page"></a>
       <h3>Sides</h3>
@@ -29,6 +27,8 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p><sub>Next.js, TypeScript, Supabase</sub></p>
       <p><a href="https://sides-rho.vercel.app">Live app</a> · <a href="https://github.com/ros4n/Sides">Code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://habit-watch-demo.vercel.app"><img src="assets/habit-watch.png" alt="Habit Watch: a drawn hand pulls at hair, and a banner says hair pulling, hand down"></a>
       <h3>Habit Watch</h3>
@@ -36,8 +36,6 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p><sub>Python, PyTorch, MediaPipe, JavaScript</sub></p>
       <p><a href="https://habit-watch-demo.vercel.app">Live demo</a> · <a href="https://github.com/ros4n/habit-watch">Code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://live-bid-flax.vercel.app"><img src="assets/livebid-home.png" alt="LiveBid home page, shown with a sample singing bowl lot"></a>
       <h3>LiveBid</h3>
@@ -45,6 +43,8 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p><sub>React, Django Channels, PostgreSQL</sub></p>
       <p><a href="https://live-bid-flax.vercel.app">Live app</a> · <a href="https://github.com/ros4n/LiveBid">Code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ros4n/mailroom"><img src="assets/mailroom-inbox.png" alt="The Mailroom inbox with sample mail from three accounts"></a>
       <h3>Mailroom</h3>
@@ -52,21 +52,12 @@ I'm a final-year Computer Engineering student at Thapathali Campus. I like softw
       <p><sub>React, Node.js, Express, SQLite</sub></p>
       <p><a href="https://github.com/ros4n/mailroom">Code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ros4n/FolderPal"><img src="assets/folderpal-alerts.png" alt="FolderPal alerts listing sample files that break the folder rules"></a>
       <h3>FolderPal</h3>
       <p>A Windows app that records file changes while you work and flags files that break your folder's rules.</p>
       <p><sub>Rust, Tauri, Svelte, SQLite</sub></p>
       <p><a href="https://github.com/ros4n/FolderPal">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://documentai-frontend-orpin.vercel.app"><img src="assets/snappy.png" alt="Snappy, a phone app for filling in paper forms"></a>
-      <h3>Snappy</h3>
-      <p>Scan a paper form, pull out the text, and fill it in from your saved details.</p>
-      <p><sub>React, TypeScript, Django, OCR</sub></p>
-      <p><a href="https://documentai-frontend-orpin.vercel.app">Live app</a> · <a href="https://github.com/ros4n/DocumentAI">Code</a></p>
     </td>
   </tr>
 </table>
